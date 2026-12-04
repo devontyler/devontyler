@@ -4,7 +4,7 @@ I’m a software developer and tradesman in Atlantic County, New Jersey. I found
 
 I came to software through hospitality, college and the tile trade. Hospitality taught me to notice the request that might get lost at a shift change. Tile work taught me what one missing measurement can do to an estimate. When I build an inquiry form, I follow the request all the way to the person who has to act on it.
 
-My faith in Yeshua Christos shapes how I want to work with people. For me, that means listening before I quote, giving people credit by name, agreeing on pay and permissions early, and leaving work the next person can look after.
+My faith shapes how I want to work with people. For me, that means listening before I quote, giving people credit by name, agreeing on pay and permissions early, and leaving work the next person can look after.
 
 ## My work
 
