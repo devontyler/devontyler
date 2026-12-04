@@ -1,17 +1,24 @@
 # Devon Tyler Barber
 
-I’m a New Jersey tradesman and the founder of Evident Technologies LLC. Tile work taught me to think about the next person who has to live with what I build. I bring that habit to software. A business owner should be able to take their website files with them. A musician should be able to tell which recording made the playlist and who played on it.
+I’m a software developer and tradesman in Atlantic County, New Jersey. I founded Evident Technologies LLC and am building it into a venture studio. I build websites and business workflows for clients through FORGE and develop products of our own.
 
-## Selected work
+I came to software through hospitality, college and the tile trade. Hospitality taught me to notice the request that might get lost at a shift change. Tile work taught me what one missing measurement can do to an estimate. When I build an inquiry form, I follow the request all the way to the person who has to act on it.
 
-- **TrueTrack** is my independent playlist builder. Search by artist or song and choose the recording you want. Keep the live take, the original order and even the deliberate repeat. Add a recording source, approve the list and take it with you. [Open the builder](https://devontyler.github.io/truetrack/skills/playlist-curator/references/index.html) · [Install on your device](https://devontyler.github.io/truetrack/#launch) · [Download the ZIP](https://github.com/devontyler/truetrack/archive/refs/heads/main.zip) · [Use with ChatGPT](https://devontyler.github.io/truetrack/chatgpt.html) · [Source](https://github.com/devontyler/truetrack)
-- **Evident FORGE** is where my company builds websites, inquiry forms and workflows for working businesses. If you have a project in mind, start with what your visitor needs to do. [Explore FORGE](https://evidtech.com/forge/)
-- **Evident ICU** is in development. We’re working on a way for a reviewer to trace a finding back to the original record. [See the project](https://evidtech.com/icu/)
+My faith in Yeshua Christos shapes how I want to work with people. For me, that means listening before I quote, giving people credit by name, agreeing on pay and permissions early, and leaving work the next person can look after.
 
-## Artists, creatives and builders
+## My work
 
-I’m building toward a studio where musicians, designers, writers and engineers can make work together. My faith shapes how I approach that work. I care about giving people credit by name, agreeing on pay and permissions early, and delivering something the people using it can keep.
+- **Evident FORGE** is where I take on client work. We start with one thing your customer or staff needs to do, agree on the scope and price, and decide which files and instructions you’ll receive at handoff. [See live work](https://evidtech.com/forge/client-previews/) · [Start a website brief](https://evidtech.com/forge/business-website/)
+- **Tillerstead LLC** is my separate New Jersey tile and remodeling business. It’s where I learned to check the surface, the layout and the scope before the first tile goes down. Evident provides technology support for its website. [Tillerstead on GitHub](https://github.com/tillerstead)
+- **Evident ICU** is in development. My experience navigating the court system is one reason I’m building it. When two documents give different dates for the same event, I want the reader to be able to open both originals and see where each date came from. [Explore ICU](https://evidtech.com/icu/)
+- **AC Civic Record** is the independent publication Evident operates. A reader can follow a local story back to the public records behind it. [Read the publication](https://accivicrecord.com/)
 
-A good introduction can be three lines. What do you make? Who is it for? What would you like to build together? One link to work you already share publicly is plenty for a first conversation.
+## Independent work
 
-[Introduce a collaboration](https://evidtech.com/partnerships/) · [Visit Evident Technologies](https://evidtech.com/)
+**TrueTrack** is my personal playlist builder. Pick the recording you meant, keep a live take or a deliberate repeat, and export the list in the order you chose. [Open the builder](https://devontyler.github.io/truetrack/skills/playlist-curator/references/index.html) · [Install on your device](https://devontyler.github.io/truetrack/#launch) · [Download the ZIP](https://github.com/devontyler/truetrack/archive/refs/heads/main.zip) · [Use with ChatGPT](https://devontyler.github.io/truetrack/chatgpt.html) · [Source](https://github.com/devontyler/truetrack)
+
+## Work with me
+
+I welcome project inquiries from New Jersey, Israel and around the world, including from people working in hospitality, trades, engineering and the arts. A short written introduction is plenty. Tell me who the work is for, what they need to be able to do, and what a successful handoff would look like.
+
+[Discuss a collaboration](https://evidtech.com/partnerships/) · [Evident Technologies on GitHub](https://github.com/evident-technologies) · [My founder story](https://evidtech.com/founder/)
