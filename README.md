@@ -1,16 +1,17 @@
-## Hi there 👋
+# Devon Tyler Barber
 
-<!--
-**devontyler/devontyler** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a New Jersey tradesman and the founder of Evident Technologies LLC. Tile work taught me to think about the next person who has to live with what I build. I bring that habit to software. A business owner should be able to take their website files with them. A musician should be able to tell which recording made the playlist and who played on it.
 
-Here are some ideas to get you started:
+## Selected work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **TrueTrack** is my independent playlist builder. Keep the live take, the original order and even the deliberate repeat. Add a recording source, approve the list and take it with you. [Try TrueTrack](https://devontyler.github.io/truetrack/) · [Read the source](https://github.com/devontyler/truetrack)
+- **Evident FORGE** is where my company builds websites, inquiry forms and workflows for working businesses. If you have a project in mind, start with what your visitor needs to do. [Explore FORGE](https://evidtech.com/forge/)
+- **Evident ICU** is in development. We’re working on a way for a reviewer to trace a finding back to the original record. [See the project](https://evidtech.com/icu/)
+
+## Artists, creatives and builders
+
+I’m building toward a studio where musicians, designers, writers and engineers can make work together. My faith shapes how I approach that work. I care about giving people credit by name, agreeing on pay and permissions early, and delivering something the people using it can keep.
+
+A good introduction can be three lines. What do you make? Who is it for? What would you like to build together? One link to work you already share publicly is plenty for a first conversation.
+
+[Introduce a collaboration](https://evidtech.com/partnerships/) · [Visit Evident Technologies](https://evidtech.com/)
