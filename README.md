@@ -4,34 +4,38 @@
 
 Atlantic County, New Jersey, United States
 
-[Personal website](https://devon-tyler.com/) · [Evident Technologies LLC](https://evidtech.com/) · [GitHub organization](https://github.com/evident-technologies)
+[Personal website & contact](https://devon-tyler.com/) · [Evident Technologies LLC](https://evidtech.com/) · [Company GitHub](https://github.com/evident-technologies)
 
 ## Building with purpose
 
-I'm the founder of Evident Technologies LLC. My background spans hospitality, tile installation, construction, and software development. I bring the same principles to digital systems that I learned in the trades: understand the foundation, measure carefully, document the work, and leave something the next person can maintain.
+I'm Devon, a software developer and the founder of Evident Technologies LLC. My background spans hospitality, tile installation, construction, and software development. I bring the same principles to digital systems that I learned in the trades: understand the foundation, measure carefully, document the work, and leave something the next person can maintain.
 
 My Christian faith guides my commitment to honest work, service, and responsible stewardship.
 
+This is my personal developer profile. I share public projects, practical demonstrations, and lessons from building software.
+
 ## Engineering focus
 
-- Accessible websites and browser-based applications
+- Accessible websites, browser-based applications, and Android development
 - Business workflows, automation, and practical digital tools
 - Structured data, public records, and evidence-oriented systems
 - Portable file formats, local-first workflows, and user ownership
 - Testing, documentation, maintainability, and responsible deployment
 
-## Personal projects
+## Public projects
 
-| Project | Purpose |
+| Project | What it does |
 | --- | --- |
-| [TrueTrack](https://github.com/devontyler/truetrack) | Browser-based playlist builder with local search, optional MusicBrainz lookups, recording selection, and portable exports. [Try the builder](https://devontyler.github.io/truetrack/skills/playlist-curator/references/index.html). |
-| [Founder Links Studio](https://github.com/devontyler/founder-links-studio) | Create standalone profile and link pages with live preview, local editing, and JSON import and export. |
+| [TrueTrack](https://github.com/devontyler/truetrack) | An offline-capable playlist builder for pasting or importing track lists, reviewing recordings, and exporting TXT and JSON. Includes optional MusicBrainz lookups and a browser handoff for YouTube playlist transfers. [Open the builder](https://devontyler.github.io/truetrack/skills/playlist-curator/references/index.html). |
+| [Founder Links Studio](https://github.com/devontyler/founder-links-studio) | A local-first digital résumé and link-page editor with live preview, editable links and symbols, accessibility settings, standalone HTML export, and JSON backup/import. Android wrapper source is included. |
 
-## Building Evident — Brick by Brick
+Founder Links Studio's expanded résumé layouts and Android Profile Pack purchase/restore implementation are being reviewed in [the version 0.9 PR](https://github.com/devontyler/founder-links-studio/pull/2). Real-device validation, Google Play purchase testing, and store publication remain pending.
 
-I use this personal account to share public projects, practical demonstrations, and lessons from building software. My ambition is to connect craftsmanship, engineering, and entrepreneurship through useful technology that people can understand, maintain, and control.
+## How I build
 
-Company products and proprietary engineering are maintained separately under Evident Technologies LLC. Public repositories document their own licensing and reuse terms; public visibility does not grant rights to private company assets.
+**Building Evident, brick by brick.** I connect craftsmanship, engineering, and entrepreneurship through useful technology that people can understand, maintain, and control. I care about clear scope, readable code, practical tests, useful documentation, and a handoff that leaves the owner able to maintain the work.
+
+Company products and proprietary engineering are maintained separately under Evident Technologies LLC. Each public repository documents its own licensing and reuse terms; private company assets remain separate.
 
 ## Work with me
 
