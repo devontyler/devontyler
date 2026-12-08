@@ -1,7 +1,7 @@
 <!-- README-STUDIO:BEGIN -->
 
 <picture>
-  <img src="assets/profile/crown-molding.svg" alt="Walnut and brass crown molding with mitered returns and a row of dentils" width="1200">
+  <img src="assets/profile/crown-molding-marble-sapphire.svg" alt="White marble crown molding with gray veining, a sapphire-blue inlay, and a row of dentils" width="1200">
 </picture>
 
 <!-- README-STUDIO:END -->
