@@ -6,55 +6,72 @@
 
 <!-- README-STUDIO:END -->
 
-# Devon Tyler Barber
+<h1 align="center">Devon Tyler Barber</h1>
 
-**Founder · Software Developer · Systems Architect · Craftsman**
+<p align="center">
+  <strong>Founder · Software&nbsp;Developer · Systems&nbsp;Architect · Craftsman</strong><br>
+  Atlantic County, New Jersey, United States
+</p>
 
-Atlantic County, New Jersey, United States
+<p align="center">
+  <a href="#public-projects">Public projects</a> ·
+  <a href="#how-i-build">How I build</a> ·
+  <a href="#work-with-me">Work with me</a>
+</p>
 
-[Personal website & contact](https://devon-tyler.com/) · [Evident Technologies LLC](https://evidtech.com/) · [Company GitHub](https://github.com/evident-technologies)
+<h2 align="center">Building with purpose</h2>
 
-## Building with purpose
+I'm Devon, a software developer and the founder of Evident Technologies LLC. My background spans hospitality, tile installation, construction, and software development.
 
-I'm Devon, a software developer and the founder of Evident Technologies LLC. My background spans hospitality, tile installation, construction, and software development. I bring the same principles to digital systems that I learned in the trades: understand the foundation, measure carefully, document the work, and leave something the next person can maintain.
+In the trades I learned to understand the foundation, measure carefully, document the work, and leave something the next person can maintain. I bring those habits to software. My Christian faith guides my commitment to honest work, service, and responsible stewardship.
 
-My Christian faith guides my commitment to honest work, service, and responsible stewardship.
+Here I share public projects, practical demonstrations, and lessons from building software.
 
-This is my personal developer profile. I share public projects, practical demonstrations, and lessons from building software.
+<h2 align="center">Engineering focus</h2>
 
-[Public projects](#public-projects) · [How I build](#how-i-build) · [Work with me](#work-with-me)
+- **Applications.** Accessible websites, browser-based tools, and Android apps.
+- **Business workflows.** Automation and practical tools for day-to-day work.
+- **Records.** Structured data, public records, and evidence-oriented systems.
+- **Ownership.** Portable file formats and local-first workflows that keep users in control.
+- **Delivery.** Testing, documentation, maintainable code, and responsible deployment.
 
-## Engineering focus
+<h2 align="center">Public projects</h2>
 
-- Accessible websites, browser-based applications, and Android development
-- Business workflows, automation, and practical digital tools
-- Structured data, public records, and evidence-oriented systems
-- Portable file formats, local-first workflows, and user ownership
-- Testing, documentation, maintainability, and responsible deployment
+<h3 align="center">TrueTrack</h3>
 
-## Public projects
+Paste or import a track list, review the recordings, and export your playlist as TXT or JSON. The builder works offline and offers optional MusicBrainz lookups and a browser handoff for YouTube playlist transfers.
 
-| Project | What it does |
-| --- | --- |
-| [TrueTrack](https://github.com/devontyler/truetrack) | An offline-capable playlist builder for pasting or importing track lists, reviewing recordings, and exporting TXT and JSON. Includes optional MusicBrainz lookups and a browser handoff for YouTube playlist transfers. [Open the builder](https://devontyler.github.io/truetrack/skills/playlist-curator/references/index.html). |
-| [Founder Links Studio](https://github.com/devontyler/founder-links-studio) | A local-first digital résumé and link-page editor with live preview, editable links and symbols, accessibility settings, standalone HTML export, and JSON backup/import. Android wrapper source is included. |
+[Open the playlist builder](https://devontyler.github.io/truetrack/skills/playlist-curator/references/index.html) · [TrueTrack source](https://github.com/devontyler/truetrack)
 
-Founder Links Studio's expanded résumé layouts and Android Profile Pack purchase/restore implementation are being reviewed in [the version 0.9 PR](https://github.com/devontyler/founder-links-studio/pull/2). Real-device validation, Google Play purchase testing, and store publication remain pending.
+<h3 align="center">Founder Links Studio</h3>
 
-## How I build
+Build a digital résumé or link page with a live preview, custom links and symbols, and accessibility settings. The editor keeps your draft on your device. You can export a standalone HTML page or back up and restore your work with JSON.
 
-**Building Evident, brick by brick.** I connect craftsmanship, engineering, and entrepreneurship through useful technology that people can understand, maintain, and control. I care about clear scope, readable code, practical tests, useful documentation, and a handoff that leaves the owner able to maintain the work.
+**Android status.** The repository includes the Android wrapper. Expanded résumé layouts and the Android Profile Pack purchase and restore flow are in review. Real-device validation, Google Play purchase testing, and store publication are pending.
 
-Company products and proprietary engineering are maintained separately under Evident Technologies LLC. Each public repository documents its own licensing and reuse terms; private company assets remain separate.
+[Founder Links Studio source](https://github.com/devontyler/founder-links-studio) · [Version 0.9 review](https://github.com/devontyler/founder-links-studio/pull/2)
 
-## Work with me
+<h2 align="center">How I build</h2>
 
-I'm available for custom websites, intake systems, workflow automation, and focused software development. I welcome professional collaboration with clients and developers in the United States and internationally.
+**Building Evident, brick by brick.** I connect craftsmanship, engineering, and entrepreneurship through technology that people can understand, maintain, and control.
+
+I start with a clear scope and focus on readable code, practical tests, and documentation the owner can use after handoff.
+
+Evident Technologies LLC maintains company products and proprietary engineering separately. Each public repository documents its licensing and reuse terms. Private company assets remain separate.
+
+<h2 align="center">Work with me</h2>
+
+I'm available for custom websites, intake systems, workflow automation, and focused software development. I welcome collaboration with clients and developers in the United States and internationally.
 
 Tell me what problem you need solved, who will use the solution, and how you want to own and maintain it after delivery.
 
-**[Contact me through my personal website](https://devon-tyler.com/)**
+<p align="center"><strong><a href="https://devon-tyler.com/">Contact me through my personal website</a></strong></p>
+
+<p align="center">
+  <a href="https://evidtech.com/">Evident Technologies LLC</a> ·
+  <a href="https://github.com/evident-technologies">Company GitHub</a>
+</p>
 
 ---
 
-*Build with integrity. Document the work. Finish what matters.*
+<p align="center"><em>Build with integrity. Document the work. Finish what matters.</em></p>
