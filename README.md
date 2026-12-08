@@ -1,3 +1,13 @@
+<!-- README-STUDIO:BEGIN -->
+
+<picture>
+  <img src="https://avatars.githubusercontent.com/u/336254610?v=4" alt="Devon Tyler Barber’s GitHub profile image" width="112">
+</picture>
+
+<p><a href="#public-projects">Public projects</a> · <a href="#how-i-build">How I build</a> · <a href="#work-with-me">Work with me</a></p>
+
+<!-- README-STUDIO:END -->
+
 # Devon Tyler Barber
 
 **Founder · Software Developer · Systems Architect · Craftsman**
