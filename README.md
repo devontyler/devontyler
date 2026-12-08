@@ -14,8 +14,8 @@
 </p>
 
 <p align="center">
-  <a href="#public-projects">Public projects</a> ·
-  <a href="#how-i-build">How I build</a> ·
+  <a href="#public-projects">Public projects</a> &nbsp;·&nbsp;
+  <a href="#how-i-build">How I build</a> &nbsp;·&nbsp;
   <a href="#work-with-me">Work with me</a>
 </p>
 
@@ -41,7 +41,7 @@ Here I share public projects, practical demonstrations, and lessons from buildin
 
 Paste or import a track list, review the recordings, and export your playlist as TXT or JSON. The builder works offline and offers optional MusicBrainz lookups and a browser handoff for YouTube playlist transfers.
 
-[Open the playlist builder](https://devontyler.github.io/truetrack/skills/playlist-curator/references/index.html) · [TrueTrack source](https://github.com/devontyler/truetrack)
+[Open the playlist builder](https://devontyler.github.io/truetrack/skills/playlist-curator/references/index.html) &nbsp;·&nbsp; [TrueTrack source](https://github.com/devontyler/truetrack)
 
 <h3 align="center">Founder Links Studio</h3>
 
@@ -49,7 +49,7 @@ Build a digital résumé or link page with a live preview, custom links and symb
 
 **Android status.** The repository includes the Android wrapper. Expanded résumé layouts and the Android Profile Pack purchase and restore flow are in review. Real-device validation, Google Play purchase testing, and store publication are pending.
 
-[Founder Links Studio source](https://github.com/devontyler/founder-links-studio) · [Version 0.9 review](https://github.com/devontyler/founder-links-studio/pull/2)
+[Founder Links Studio source](https://github.com/devontyler/founder-links-studio) &nbsp;·&nbsp; [Version 0.9 review](https://github.com/devontyler/founder-links-studio/pull/2)
 
 <h2 align="center">How I build</h2>
 
@@ -68,7 +68,7 @@ Tell me what problem you need solved, who will use the solution, and how you wan
 <p align="center"><strong><a href="https://devon-tyler.com/">Contact me through my personal website</a></strong></p>
 
 <p align="center">
-  <a href="https://evidtech.com/">Evident Technologies LLC</a> ·
+  <a href="https://evidtech.com/">Evident Technologies LLC</a> &nbsp;·&nbsp;
   <a href="https://github.com/evident-technologies">Company GitHub</a>
 </p>
 
