@@ -1,10 +1,8 @@
 <!-- README-STUDIO:BEGIN -->
 
 <picture>
-  <img src="https://avatars.githubusercontent.com/u/336254610?v=4" alt="Devon Tyler Barber’s GitHub profile image" width="112">
+  <img src="assets/profile/crown-molding.svg" alt="Walnut and brass crown molding with mitered returns and a row of dentils" width="1200">
 </picture>
-
-<p><a href="#public-projects">Public projects</a> · <a href="#how-i-build">How I build</a> · <a href="#work-with-me">Work with me</a></p>
 
 <!-- README-STUDIO:END -->
 
@@ -23,6 +21,8 @@ I'm Devon, a software developer and the founder of Evident Technologies LLC. My 
 My Christian faith guides my commitment to honest work, service, and responsible stewardship.
 
 This is my personal developer profile. I share public projects, practical demonstrations, and lessons from building software.
+
+[Public projects](#public-projects) · [How I build](#how-i-build) · [Work with me](#work-with-me)
 
 ## Engineering focus
 
