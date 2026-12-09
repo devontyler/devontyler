@@ -16,3 +16,5 @@ This notice concerns profile artwork only; it does not modify any software licen
 - Graphite: `#303640`
 
 The public foundation is a display-resolution derivative of the approved AI-assisted artwork. No exclusive rights in generic classical masonry, colors, or architectural motifs are asserted.
+
+The displayed foundation integrates a vector Glory Red inlay into the lower trim of the original WebP. Both source and composite are retained; the composite is self-contained so the accent cannot separate from the stone when the README scales.
