@@ -82,9 +82,5 @@ Tell me what problem you need solved, who will use the solution, and how you wan
 </p>
 
 <picture>
-  <img src="assets/profile/glory-red-rule.svg" alt="" width="1200">
-</picture>
-
-<picture>
-  <img src="assets/profile/foundation-marble-sapphire.webp" alt="Classical white marble stone foundation with sapphire-blue inlay and stepped footing" width="1200">
+  <img src="assets/profile/foundation-marble-sapphire-glory-red.svg" alt="Classical white marble stone foundation with sapphire-blue upper inlay and Glory Red lower trim inlay" width="1200">
 </picture>
