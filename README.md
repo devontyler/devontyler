@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="#public-projects">Public projects</a> &nbsp;·&nbsp;
+  <a href="#public-projects">Application roadmap</a> &nbsp;·&nbsp;
   <a href="#how-i-build">How I build</a> &nbsp;·&nbsp;
   <a href="#work-with-me">Work with me</a>
 </p>
@@ -25,7 +25,7 @@ I'm Devon, a software developer and the founder of Evident Technologies LLC. My 
 
 In the trades I learned to understand the foundation, measure carefully, document the work, and leave something the next person can maintain. I bring those habits to software. My Christian faith guides my commitment to honest work, service, and responsible stewardship.
 
-Here I share public projects, practical demonstrations, and lessons from building software.
+Here I document my engineering work, applications in development, and lessons learned while preparing them for release.
 
 <h2 align="center">Engineering focus</h2>
 
@@ -37,19 +37,21 @@ Here I share public projects, practical demonstrations, and lessons from buildin
 
 <h2 align="center">Public projects</h2>
 
-<h3 align="center">TrueTrack</h3>
+<p align="center"><strong>Application development &amp; launch roadmap</strong></p>
 
-Paste or import a track list, review the recordings, and export your playlist as TXT or JSON. The builder works offline and offers optional MusicBrainz lookups and a browser handoff for YouTube playlist transfers.
+All five applications are in development and preparing for launch. None is being represented as a finished, production-ready, commercially available, or store-published application. Public source repositories are development workspaces, not release endorsements.
 
-[Open the playlist builder](https://devontyler.github.io/truetrack/skills/playlist-curator/references/index.html) &nbsp;·&nbsp; [TrueTrack source](https://github.com/devontyler/truetrack)
+| Priority | Application | Intended purpose | Status |
+| :---: | :--- | :--- | :--- |
+| 01 | [Founder Links Studio](https://github.com/devontyler/founder-links-studio) | Digital identity and portable résumé publishing | In development |
+| 02 | [TrueTrack](https://github.com/devontyler/truetrack) | Playlist organization and portability | In development |
+| 03 | Geneva Bible Study | Offline Scripture study and research | In development |
+| 04 | Civics Hierarchy | Government structures and civic education | In development |
+| 05 | CodeForge | Developer productivity and application engineering | In development |
 
-<h3 align="center">Founder Links Studio</h3>
+**Launch priorities.** Founder Links Studio leads as a focused commercial delivery candidate, followed by TrueTrack as an independent consumer application. Geneva Bible Study is a mission-aligned study tool; Civics Hierarchy is intended for public education; CodeForge is a higher-complexity engineering initiative.
 
-Build a digital résumé or link page with a live preview, custom links and symbols, and accessibility settings. The editor keeps your draft on your device. You can export a standalone HTML page or back up and restore your work with JSON.
-
-**Android status.** The repository includes the Android wrapper. Expanded résumé layouts and the Android Profile Pack purchase and restore flow are in review. Real-device validation, Google Play purchase testing, and store publication are pending.
-
-[Founder Links Studio source](https://github.com/devontyler/founder-links-studio) &nbsp;·&nbsp; [Version 0.9 review](https://github.com/devontyler/founder-links-studio/pull/2)
+Release readiness requires documented scope, licensing and dependency review, functional and accessibility testing, privacy and security review, supported-runtime validation, and a verified distribution path. Payment and store availability will be announced only after applicable checks are complete.
 
 <h2 align="center">How I build</h2>
 
@@ -57,11 +59,11 @@ Build a digital résumé or link page with a live preview, custom links and symb
 
 I start with a clear scope and focus on readable code, practical tests, and documentation the owner can use after handoff.
 
-Evident Technologies LLC maintains company products and proprietary engineering separately. Each public repository documents its licensing and reuse terms. Private company assets remain separate.
+Evident Technologies LLC maintains company products and proprietary engineering separately. Licensing and reuse terms must be established and reviewed for each application before release. Private company assets remain separate.
 
 <h2 align="center">Work with me</h2>
 
-I'm available for custom websites, intake systems, workflow automation, and focused software development. I welcome collaboration with clients and developers in the United States and internationally.
+I welcome inquiries for custom websites, intake systems, workflow automation, and focused software development, subject to an agreed scope and delivery capacity. I welcome collaboration with clients and developers in the United States and internationally.
 
 Tell me what problem you need solved, who will use the solution, and how you want to own and maintain it after delivery.
 
@@ -72,6 +74,17 @@ Tell me what problem you need solved, who will use the solution, and how you wan
   <a href="https://github.com/evident-technologies">Company GitHub</a>
 </p>
 
----
 
 <p align="center"><em>Build with integrity. Document the work. Finish what matters.</em></p>
+
+<p align="center">
+  <a href="assets/profile/NOTICE.md">Profile artwork &amp; rights notice</a>
+</p>
+
+<picture>
+  <img src="assets/profile/glory-red-rule.svg" alt="" width="1200">
+</picture>
+
+<picture>
+  <img src="assets/profile/foundation-marble-sapphire.webp" alt="Classical white marble stone foundation with sapphire-blue inlay and stepped footing" width="1200">
+</picture>
