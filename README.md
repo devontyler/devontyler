@@ -43,8 +43,8 @@ All five applications are in development and preparing for launch. None is being
 
 | Priority | Application | Intended purpose | Status |
 | :---: | :--- | :--- | :--- |
-| 01 | [Founder Links Studio](https://github.com/devontyler/founder-links-studio) | Digital identity and portable résumé publishing | In development |
-| 02 | [TrueTrack](https://github.com/devontyler/truetrack) | Playlist organization and portability | In development |
+| 01 | [Presence Studio](https://github.com/devontyler/founder-links-studio) | Digital identity and portable résumé publishing | In development |
+| 02 | [True Track](https://github.com/devontyler/truetrack) | Playlist organization and portability | In development |
 | 03 | Geneva Bible Study | Offline Scripture study and research | In development |
 | 04 | Civics Hierarchy | Government structures and civic education | In development |
 | 05 | CodeForge | Developer productivity and application engineering | In development |
