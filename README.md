@@ -12,8 +12,6 @@
 
 I founded Evident Technologies LLC to build useful, maintainable technology. My background in hospitality, tile installation, construction and software development informs how I work: understand the foundation, measure carefully, document the work and leave something the next person can maintain.
 
-My faith in my Lord and Savior, Yeshua Christos, guides my commitment to honest work, service and responsible stewardship.
-
 ## Engineering focus
 
 | Discipline | Focus |
